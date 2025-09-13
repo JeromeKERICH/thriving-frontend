@@ -1,0 +1,77 @@
+import { useState, useEffect } from 'react';
+
+const BlogHero = () => {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    setIsVisible(true);
+  }, []);
+
+  return (
+    <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden bg-gray-900">
+      {/* Background Pattern */}
+      <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMC4xIiBzdHJva2Utb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTAgMEw2MCA2ME02MCAwTDAgNjAiLz48L2c+PC9zdmc+')] opacity-10"></div>
+      
+      
+      {/* Content Container */}
+      <div className="relative z-20 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+        
+        
+        {/* Headline */}
+        <h1 className={`text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white mb-6 leading-tight transform transition-all duration-1000 delay-150 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}>
+          Read Our Blogs
+        </h1>
+        
+    
+        
+      </div>
+      
+     
+      
+      {/* Custom Animation Keyframes */}
+      <style jsx>{`
+        @keyframes float1 {
+          0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+          33% { transform: translateY(-20px) translateX(10px) scale(1.05); }
+          66% { transform: translateY(10px) translateX(-5px) scale(0.95); }
+        }
+        @keyframes float2 {
+          0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+          33% { transform: translateY(15px) translateX(-12px) scale(1.1); }
+          66% { transform: translateY(-8px) translateX(8px) scale(0.9); }
+        }
+        @keyframes float3 {
+          0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+          33% { transform: translateY(-12px) translateX(-8px) scale(1.05); }
+          66% { transform: translateY(18px) translateX(5px) scale(0.95); }
+        }
+        @keyframes scroll {
+          0% { opacity: 1; transform: translateY(0); }
+          100% { opacity: 0; transform: translateY(12px); }
+        }
+        @keyframes bounceSlow {
+          0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+          40% {transform: translateY(-8px);}
+          60% {transform: translateY(-4px);}
+        }
+        .animate-float-1 {
+          animation: float1 15s ease-in-out infinite;
+        }
+        .animate-float-2 {
+          animation: float2 12s ease-in-out infinite;
+        }
+        .animate-float-3 {
+          animation: float3 18s ease-in-out infinite;
+        }
+        .animate-scroll {
+          animation: scroll 2s infinite;
+        }
+        .animate-bounce-slow {
+          animation: bounceSlow 2s infinite;
+        }
+      `}</style>
+    </section>
+  );
+};
+
+export default BlogHero;
