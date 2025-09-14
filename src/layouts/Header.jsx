@@ -48,13 +48,14 @@ const Navbar = () => {
               Contact
               <span className="absolute bottom-0 left-1/4 w-1/2 h-0.5 bg-[#5F9EA0] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
             </Link>
-            <button className="ml-4 px-5 py-2.5 rounded-md text-sm font-medium text-white transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5" 
+            <a href='https://chat.whatsapp.com/EAkIHDgyA6c6Oi0H2BJGwd' 
+            className="ml-4 px-5 py-2.5 rounded-full text-sm font-medium text-white transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
                     style={{ 
                       background: 'linear-gradient(to right, #FFA500, #FFD700)',
                       boxShadow: '0 4px 6px rgba(255, 165, 0, 0.2)'
                     }}>
               Join Community
-            </button>
+            </a>
           </div>
 
           {/* Mobile menu button */}
@@ -87,29 +88,29 @@ const Navbar = () => {
       {isMenuOpen && (
         <div className="md:hidden bg-white shadow-xl rounded-b-lg">
           <div className="px-2 pt-2 pb-4 space-y-1">
-            <a href="#" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
+            <Link to="/" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               Home
-            </a>
-            <a href="#" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
+            </Link>
+            <Link to="/about" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               About
-            </a>
-            <a href="#" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
+            </Link>
+            <Link to="/programs" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               Programs
-            </a>
-            <a href="#" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
+            </Link>
+            <Link to="/blog" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               Blog
-            </a>
-            <a href="#" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
+            </Link>
+            <Link to="/contact" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               Contact
-            </a>
+            </Link>
             <div className="px-3 pt-3">
-              <button className="w-full px-4 py-3 rounded-md text-base font-medium text-white transition-colors duration-300 shadow-md" 
+              <a href='https://chat.whatsapp.com/EAkIHDgyA6c6Oi0H2BJGwd' className="w-full px-4 py-3 rounded-full text-base font-medium text-white transition-colors duration-300 shadow-md" 
                       style={{ 
                         background: 'linear-gradient(to right, #FFA500, #FFD700)',
                         boxShadow: '0 4px 6px rgba(255, 165, 0, 0.2)'
                       }}>
                 Join Community
-              </button>
+              </a>
             </div>
           </div>
         </div>

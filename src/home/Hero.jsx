@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const HeroSection = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -61,7 +62,7 @@ const HeroSection = () => {
         
         {/* Sleek CTA Buttons */}
         <div className={`flex flex-col sm:flex-row gap-5 justify-center items-center mb-6 transform transition-all duration-1000 delay-500 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-          <button className="px-8 py-4 bg-gradient-to-r from-[#FFA500] to-[#FFD700] text-white font-medium rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 group relative overflow-hidden">
+          <a href='https://chat.whatsapp.com/EAkIHDgyA6c6Oi0H2BJGwd' className="px-8 py-4 bg-gradient-to-r from-[#FFA500] to-[#FFD700] text-white font-medium rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 group relative overflow-hidden">
             <span className="relative z-10 flex items-center justify-center">
               Join Our Community
               <svg className="w-5 h-5 ml-2 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -69,10 +70,10 @@ const HeroSection = () => {
               </svg>
             </span>
             <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-[#FFA500] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-          </button>
-          <button className="px-8 py-4 bg-transparent text-white font-medium rounded-full border border-white/30 hover:border-white/50 hover:bg-white/5 transition-all duration-300 group">
+          </a>
+          <Link to="/programs" className="px-8 py-4 bg-transparent text-white font-medium rounded-full border border-white/30 hover:border-white/50 hover:bg-white/5 transition-all duration-300 group">
             <span className="relative z-10">Explore Programs</span>
-          </button>
+          </Link>
         </div>
         
         

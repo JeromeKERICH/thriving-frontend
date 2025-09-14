@@ -48,7 +48,7 @@ const BlogSection = () => {
         {/* Section Header */}
         <div className={`text-center mb-16 transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-gray-800 mb-4">
-            From Our <span className="text-[#FFA500]">Blog</span>
+            Thriving<span className="text-[#FFA500]"> Articles</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Insights, stories, and advice to help you thrive as both a mom and a professional.
