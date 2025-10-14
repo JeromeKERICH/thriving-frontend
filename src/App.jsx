@@ -6,7 +6,10 @@ import Footer from "./layouts/Footer";
 import ProgramsSection from "./pages/Programs";
 import About from "./pages/About";
 import ContactSection from "./pages/Contact";
-import Blog from "./pages/Blog";
+
+import AssessmentPage from "./pages/Assessment";
+import Events from "./pages/Events";
+
 
 
 function App() {
@@ -21,7 +24,10 @@ function App() {
           <Route path="/programs" element={<ProgramsSection/>}/>
          <Route path="/about" element={<About/>} />
          <Route path="/contact" element={<ContactSection/>}/>
-         <Route path="/blog" element={<Blog/>}/>
+         
+         <Route path="/assessment" element={<AssessmentPage/>}/>
+         <Route path="/events" element={<Events/>}/>
+         
           
         
         </Routes>

@@ -13,7 +13,7 @@ const TestimonialSection = () => {
       id: 1,
       name: "Rosemary Kanyingi",
       role: "Freelance Designer",
-      content: "Thriving Moms' Space gave me the confidence to start my freelance business while raising my two toddlers. The community support and flexible learning options made all the difference in balancing motherhood and career.",
+      content: "Lucy is consistent, focused, and an achiever. She ensures her set goals are met in time, open to learning new skills and implementing them towards achieving her set goals.",
       rating: 5
     },
     {
@@ -21,7 +21,7 @@ const TestimonialSection = () => {
       name: "Hottensia Mugure",
       role: "Digital Marketing Specialist",
       image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1287&q=80",
-      content: "I went from feeling completely lost to launching my own digital marketing agency in just 6 months. The skills I gained here are directly responsible for my success and ability to work around my family's schedule.",
+      content: "Lucy is determined towards her goals, persistent in her work, and open-minded. I highly recommend her if you need someone to offer you sound career guidance.",
       rating: 5
     },
     {
@@ -29,14 +29,14 @@ const TestimonialSection = () => {
       name: "Pauline Ngung'u",
       role: "Web Developer",
       image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1288&q=80",
-      content: "As a single mom, I needed to find a career that offered both flexibility and good income. Thriving Moms' Space provided the perfect roadmap and community support to make my transition into tech possible.",
+      content: "Working with Lucy has been a game changer for me. As a young mum, I wanted to find a way to monetize my skills in the digital space but I didn't know where to start",
       rating: 5
     },
 
     {
         id: 3,
         name: "Nice Nyokabi",
-        content: "Thriving Moms' Space transformed my life. The courses are practical and the community is incredibly supportive. I've gained skills that allow me to work from home and be present for my kids.",
+        content: "Working with Lucy has been a game changer for me. As a young mum, I wanted to find a way to monetize my skills in the digital space but I didn't know where to start.",
         rating: 5
       }
   ];

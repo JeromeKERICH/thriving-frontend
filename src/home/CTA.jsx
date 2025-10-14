@@ -31,16 +31,12 @@ const CTASection = () => {
           
 
           {/* CTA Button */}
-          <button className="group relative px-8 py-4 bg-gradient-to-r from-[#FFA500] to-[#FFD700] text-white font-semibold rounded-full shadow-2xl hover:shadow-3xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden">
-            <span className="relative z-10 flex items-center justify-center">
+          <a href='https://chat.whatsapp.com/EAkIHDgyA6c6Oi0H2BJGwd?mode=ems_wa_t' className="group relative px-8 py-4 bg-gradient-to-r from-[#FFA500] to-[#FFD700] text-white font-semibold rounded-full">
+            
                
               Join Our Community
-              <svg className="w-5 h-5 ml-3 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-              </svg>
-            </span>
-            <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-[#FFA500] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-          </button>
+              
+          </a>
 
           
         </div>

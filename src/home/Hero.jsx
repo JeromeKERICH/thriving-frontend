@@ -1,9 +1,10 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
+
 const HeroSection = () => {
   const [isVisible, setIsVisible] = useState(false);
-
+  
   useEffect(() => {
     setIsVisible(true);
   }, []);
@@ -71,9 +72,17 @@ const HeroSection = () => {
             </span>
             <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-[#FFA500] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
           </a>
-          <Link to="/programs" className="px-8 py-4 bg-transparent text-white font-medium rounded-full border border-white/30 hover:border-white/50 hover:bg-white/5 transition-all duration-300 group">
-            <span className="relative z-10">Explore Programs</span>
+          <Link to='/assessment'className="px-8 py-4 bg-transparent text-white font-medium rounded-full border-2 border-white border-opacity-30 hover:border-opacity-60 transition-all duration-300 group">
+            <span className="relative z-10 flex items-center justify-center">
+              Take Free Assessment
+              <svg className="w-5 h-5 ml-2 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+              </svg>
+            </span>
           </Link>
+         
+
+
         </div>
         
         

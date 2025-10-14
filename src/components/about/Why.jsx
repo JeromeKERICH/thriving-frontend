@@ -97,20 +97,7 @@ const DifferenceSection = () => {
         </div>
 
         
-        {/* CTA Section */}
-        <div className={`text-center mt-16 transform transition-all duration-1000 delay-500 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'}`}>
-          <h3 className="text-2xl font-semibold text-gray-800 mb-6">Experience the Thriving Difference</h3>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            
-            <a 
-              href="#" 
-              className="  px-8 py-3 bg-transparent text-gray-800 font-medium rounded-full border border-gray-300 hover:border-gray-500 hover:bg-gray-100 transition-all duration-300"
-            >
-                View Success Stories
-                
-            </a>
-          </div>
-        </div>
+        
       </div>
     </section>
   );

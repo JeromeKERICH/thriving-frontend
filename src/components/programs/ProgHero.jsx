@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
-import AssessmentFormModal from '../modal/AssessmentForm';
+import { Link } from 'react-router-dom';
 
 const ProgramsHero = () => {
   const [isVisible, setIsVisible] = useState(false);
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  
 
   useEffect(() => {
     setIsVisible(true);
@@ -30,15 +30,15 @@ const ProgramsHero = () => {
         
         
         <div className={`flex sm:flex-row gap-4 justify-center items-center`}>
-        <button className="px-6 py-3 text-xs bg-gradient-to-r from-[#FFA500] to-[#FFD700] text-white font-semibold rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 group relative overflow-hidden"> <span className="relative z-10">Explore Programs</span> <div className="absolute inset-0 bg-gradient-to-r from-[#FFD700] to-[#FFA500] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-          </button>
-          <button
-            onClick={() => setIsModalOpen(true)}
+        
+          <Link 
+            to="/assessment"
+            
             className="px-6 py-3 text-xs bg-transparent text-white font-semibold rounded-full border-2 border-white border-opacity-30 hover:border-opacity-60 transition-all duration-300 group"> 
             <span className="relative z-10">Take Assessment</span>
-          </button>
+          </Link>
         </div>
-        <AssessmentFormModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+        
 
       </div>
       

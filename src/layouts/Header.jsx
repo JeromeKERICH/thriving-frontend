@@ -15,13 +15,13 @@ const Navbar = () => {
 
   return (
     <nav className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white shadow-xl py-2' : 'bg-gradient-to-r from-gray-100 to-gray-200 py-3'}`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-4 lg:px-6">
         <div className="flex justify-between items-center">
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <div className="flex items-center space-x-2">
               <img 
-              src='assets/logo.png' alt="Logo" className="h-15 w-50 object-contain" />
+              src='assets/logo.png' alt="Logo" className="h-10 w-50 object-contain" />
               
             </div>
           </div>
@@ -40,10 +40,11 @@ const Navbar = () => {
               Programs
               <span className="absolute bottom-0 left-1/4 w-1/2 h-0.5 bg-[#5F9EA0] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
             </Link>
-            <Link to="/blog" className="px-4 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-[#5F9EA0] transition-colors relative group">
-              Blog
+            <Link to="/events" className="px-4 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-[#5F9EA0] transition-colors relative group">
+              Events
               <span className="absolute bottom-0 left-1/4 w-1/2 h-0.5 bg-[#5F9EA0] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
             </Link>
+            
             <Link to="/contact" className="px-4 py-2 rounded-md text-sm font-medium text-gray-600 hover:text-[#5F9EA0] transition-colors relative group">
               Contact
               <span className="absolute bottom-0 left-1/4 w-1/2 h-0.5 bg-[#5F9EA0] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
@@ -97,9 +98,10 @@ const Navbar = () => {
             <Link to="/programs" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               Programs
             </Link>
-            <Link to="/blog" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
-              Blog
+            <Link to="/events" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
+              Events
             </Link>
+            
             <Link to="/contact" className="block px-3 py-3 rounded-md text-base font-medium text-gray-600 hover:text-[#5F9EA0] hover:bg-gray-50 transition-colors duration-300">
               Contact
             </Link>
